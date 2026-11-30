@@ -1,6 +1,6 @@
 cask "stashapp" do
-  version "1.2.0"
-  sha256 "bbd977a2f768a5ffbbb15a0a361a8f142c1435c249a1c94dd9cbdcfce7d38e1a"
+  version "1.2.1"
+  sha256 "56697a7d9c74464ec32229756b50d00ee5df9f733aeb316148bd0fdc48f0c710"
 
   url "https://github.com/Debsnil24/Stash/releases/download/v#{version}/Stash-#{version}.dmg"
   name "Stash"
