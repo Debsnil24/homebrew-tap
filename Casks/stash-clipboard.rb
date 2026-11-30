@@ -4,7 +4,7 @@ cask "stash-clipboard" do
 
   url "https://github.com/Debsnil24/Stash/releases/download/v#{version}/Stash-#{version}.dmg"
   name "Stash"
-  desc "Clipboard history that stays on your Mac"
+  desc "Clipboard history manager that keeps everything local"
   homepage "https://github.com/Debsnil24/Stash"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "stash-clipboard" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Stash.app"
 

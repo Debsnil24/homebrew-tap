@@ -5,7 +5,9 @@
 Clipboard history for macOS that stays on your Mac. [Project page](https://github.com/Debsnil24/Stash).
 
 ```bash
-brew install --cask debsnil24/tap/stash-clipboard
+brew tap debsnil24/tap
+brew trust debsnil24/tap      # Homebrew 7+ only loads casks from taps you trust
+brew install --cask stash-clipboard
 ```
 
 Upgrade with `brew upgrade --cask stash-clipboard`.
